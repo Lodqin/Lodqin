@@ -6,7 +6,7 @@
 <br>
 <br>
 
-I make desktop apps and Roblox games.
+I make apps and games.
 
 <br>
 
